@@ -126,7 +126,6 @@ Once the containers are running, set up the database:
 
 ```bash
 docker-compose run web rake db:create
-docker-compose run web rake db:migrate
 ```
 
 ### 4. Verify Deployment
